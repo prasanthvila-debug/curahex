@@ -1,0 +1,5 @@
+{
+  "name": "CuraHex",
+  "description": "SECURE E-PRESCRIPTION MANAGEMENT SYSTEM WITH QR CODE VERIFICATION",
+  "requestFramePermissions": ["camera"]
+}
